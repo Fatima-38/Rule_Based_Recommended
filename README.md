@@ -1,0 +1,3 @@
+⚖️ Weighted Scoring System for Activity Recommendation
+
+This Python program recommends an activity based on the user’s current feeling and time of day using a simple weighted scoring system. Each possible activity — read, walk, nap, and music — receives scores according to predefined rules that reflect suitable choices for different moods and times. The program collects user input interactively, validates responses, and displays both the best activity recommendation and the score breakdown for transparency. It demonstrates the use of rule-based logic, dictionary data structures, and user interaction loops to build intelligent decision-making programs. 💡🤖
